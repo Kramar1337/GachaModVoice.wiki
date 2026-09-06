@@ -1,9 +1,8 @@
 # GachaModVoice — Wiki
 
-Нейросетевая озвучка для гача игр.
 Здесь собраны настройки, запуск и решения проблем — по лаунчеру и по каждой игре отдельно.
 
-**Ссылки:** [Boosty](https://boosty.to/kramar1337) · [Telegram](https://t.me/GachaModVoice) · [YouTube](https://www.youtube.com/@Kranulingus1337) · [GitHub](https://github.com/Kramar1337/GachaModVoice)
+**Ссылки:** [Boosty](https://boosty.to/kramar1337) · [Telegram](https://t.me/GachaModVoice) · [YouTube](https://www.youtube.com/@Kranulingus1337)
 
 ---
 
