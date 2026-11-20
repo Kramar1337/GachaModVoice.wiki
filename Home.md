@@ -45,6 +45,7 @@
 
 ## Android
 
+<details>
 <summary><b>Установка русской озвучки на Android через USB</b></summary>
 
 <br>
