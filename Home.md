@@ -116,7 +116,7 @@
 </details>
 
 <details>
-<summary><b>GMV Patch на Android необходим для некоторых игр: Zenless, Endfield, Genshin</b></summary>
+<summary><b>GMV Patch на Android необходим для удержания русификатора в рабочем состоянии: Zenless, Endfield, Genshin</b></summary>
 
 <br>
 
