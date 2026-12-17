@@ -20,17 +20,6 @@
 
 Инструкция по установке и запуску на Android.
 
-- [Gacha Mod Voice Wiki](#-gacha-mod-voice--wiki)
-- [Лаунчер](#-лаунчер)
-- [Android](#-android)
-- [Игры](#-игры)
-- [Zenless Zone Zero](#zenless-zone-zero)
-- [Arknights: Endfield](#arknights-endfield)
-- [Genshin Impact](#genshin-impact)
-- [Honkai: Star Rail](#honkai-star-rail)
-- [Neverness to Everness](#neverness-to-everness)
-- [Silver Palace](#silver-palace)
-
 ---
 
 ## 📚 Лаунчер
