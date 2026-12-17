@@ -542,8 +542,8 @@ Steam:
 
 В папке игры будут созданы следующие файлы:
 
-- `SilverPalaceGamesGlobal\Silver Palace\SilverPalace\Content\Paks\~modspakchunk999-SilverRU-all-WindowsClient_9999_P.pak`
-- `SilverPalaceGamesGlobal\Silver Palace\SilverPalace\Content\Paks\~modspakchunk999-SilverRU-f-WindowsClient_9999_P.pak`
+- `SilverPalaceGamesGlobal\Silver Palace\SilverPalace\Content\Paks\~mods\pakchunk999-SilverRU-all-WindowsClient_9999_P.pak`
+- `SilverPalaceGamesGlobal\Silver Palace\SilverPalace\Content\Paks\~mods\pakchunk999-SilverRU-f-WindowsClient_9999_P.pak`
 
 **🗑️ Как удалить русификатор вручную**
 
