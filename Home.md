@@ -4,11 +4,13 @@
 
 **Ссылки:**
 
-[Boosty](https://boosty.to/kramar1337)
-[Telegram](https://t.me/GachaModVoice)
-[YouTube](https://www.youtube.com/@Kranulingus1337)
+[Boosty](https://boosty.to/kramar1337) · [Telegram](https://t.me/GachaModVoice) · [YouTube](https://www.youtube.com/@Kranulingus1337)
 
-[Видео инструкция №1](https://www.youtube.com/watch?v=ax_Jd-PKxt0)
+[Видео инструкция №1](https://www.youtube.com/watch?v=ax_Jd-PKxt0) Регистрация, оплата, скачивание, запуск, установка.
+
+Видео инструкция №2 (скоро) подводные камни каждой игры.
+
+Видео инструкция №3 (скоро) установка Android версии.
 
 ---
 
