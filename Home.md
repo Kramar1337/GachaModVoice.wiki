@@ -2,9 +2,7 @@
 
 Здесь собраны настройки, запуск и решения проблем по лаунчеру и по каждой игре отдельно.
 
-**Ссылки:**
-
-[Boosty](https://boosty.to/kramar1337) · [Telegram](https://t.me/GachaModVoice) · [YouTube](https://www.youtube.com/@Kranulingus1337)
+**Ссылки:** [Boosty](https://boosty.to/kramar1337) · [Telegram](https://t.me/GachaModVoice) · [YouTube](https://www.youtube.com/@Kranulingus1337)
 
 [Видео инструкция №1](https://www.youtube.com/watch?v=ax_Jd-PKxt0) · регистрация, оплата, скачивание, запуск, установка.
 
