@@ -420,7 +420,7 @@ Steam:
 3. Войдите в мир. Игра докачает около 1 ГБ, проверит файлы и должна пустить вас в игру.
 4. Если не помогло, повторите шаги 1–3.
 
-*При тестировании у меня получилось восстановить файлы со второй попытки.*
+*При тестировании у меня срабатывало со второй попытки.*
 
 **Android**
 
@@ -544,10 +544,12 @@ Steam:
 
 - `SilverPalaceGamesGlobal\Silver Palace\SilverPalace\Content\Paks\~mods\pakchunk999-SilverRU-all-WindowsClient_9999_P.pak`
 - `SilverPalaceGamesGlobal\Silver Palace\SilverPalace\Content\Paks\~mods\pakchunk999-SilverRU-f-WindowsClient_9999_P.pak`
+- `SilverPalaceGamesGlobal\Silver Palace\SilverPalace\Binaries\Win64\winmm.dll`
+- `SilverPalaceGamesGlobal\Silver Palace\SilverPalace\Binaries\Win64\rupak.asi`
 
 **🗑️ Как удалить русификатор вручную**
 
-Если вы хотите удалить озвучку самостоятельно, удалите перечисленные выше PAK-файлы из папки игры.
+Автоматически в лаунчере, или вручную удалите перечисленные выше PAK-файлы из папки игры.
 
 </details>
 
