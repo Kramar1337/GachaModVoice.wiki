@@ -1,4 +1,4 @@
-# 🎮 Gacha Mod Voice — Wiki
+# Gacha Mod Voice — Wiki
 
 Всё необходимое для работы с Gacha Mod Voice: от регистрации и установки до запуска игр и решения возможных проблем.
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 📚 Лаунчер
+## Лаунчер
 
 <details>
 <summary><b>⚙️ Возможности и настройки</b></summary>
@@ -55,7 +55,7 @@
 
 ---
 
-## 📱 Android
+## Android
 
 <details>
 <summary><b>📲 Установка русской озвучки через USB</b></summary>
@@ -205,7 +205,7 @@ GMV Patch помогает поддерживать русификатор в р
 
 ---
 
-# 🎮 Игры
+# Игры
 
 ## Zenless Zone Zero
 
